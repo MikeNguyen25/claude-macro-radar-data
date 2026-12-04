@@ -1,52 +1,52 @@
 {
- "ranAt": "2026-11-11T03:07:45+00:00",
+ "ranAt": "2026-12-04T03:33:56+00:00",
  "MKT.BTC": {
   "ok": true,
-  "n": 118,
+  "n": 119,
   "first": "2017-01",
-  "last": "2026-10",
+  "last": "2026-11",
   "source": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD"
  },
  "MKT.SOL": {
   "ok": true,
-  "n": 79,
+  "n": 80,
   "first": "2020-04",
-  "last": "2026-10",
+  "last": "2026-11",
   "source": "https://query1.finance.yahoo.com/v8/finance/chart/SOL-USD"
  },
  "MKT.DOGE": {
   "ok": true,
-  "n": 108,
+  "n": 109,
   "first": "2017-11",
-  "last": "2026-10",
+  "last": "2026-11",
   "source": "https://query1.finance.yahoo.com/v8/finance/chart/DOGE-USD"
  },
  "MKT.TRX": {
   "ok": true,
-  "n": 108,
+  "n": 109,
   "first": "2017-11",
-  "last": "2026-10",
+  "last": "2026-11",
   "source": "https://query1.finance.yahoo.com/v8/finance/chart/TRX-USD"
  },
  "MKT.SPX": {
   "ok": true,
-  "n": 118,
+  "n": 119,
   "first": "2017-01",
-  "last": "2026-10",
+  "last": "2026-11",
   "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC"
  },
  "MKT.NDX": {
   "ok": true,
-  "n": 118,
+  "n": 119,
   "first": "2017-01",
-  "last": "2026-10",
+  "last": "2026-11",
   "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC"
  },
  "MKT.STI": {
   "ok": true,
-  "n": 118,
+  "n": 119,
   "first": "2017-01",
-  "last": "2026-10",
+  "last": "2026-11",
   "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESTI"
  },
  "MKT.SET": {
@@ -59,9 +59,9 @@
  },
  "US.dxy": {
   "ok": true,
-  "n": 118,
+  "n": 119,
   "first": "2017-01",
-  "last": "2026-10",
+  "last": "2026-11",
   "source": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB"
  },
  "WORLD.brent": {
@@ -80,9 +80,9 @@
  },
  "US.core_pce_yoy": {
   "ok": true,
-  "n": 105,
+  "n": 106,
   "first": "2018-01",
-  "last": "2026-09",
+  "last": "2026-10",
   "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE&cosd=2017-01-01"
  },
  "US.unemp": {
@@ -101,16 +101,16 @@
  },
  "US.fed_funds": {
   "ok": true,
-  "n": 118,
+  "n": 119,
   "first": "2017-01",
-  "last": "2026-10",
+  "last": "2026-11",
   "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS&cosd=2017-01-01"
  },
  "US.us10y": {
   "ok": true,
-  "n": 118,
+  "n": 119,
   "first": "2017-01",
-  "last": "2026-10",
+  "last": "2026-11",
   "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GS10&cosd=2017-01-01"
  },
  "US.gdp_qoq": {
@@ -122,23 +122,23 @@
  },
  "US.vix": {
   "ok": true,
-  "n": 118,
+  "n": 119,
   "first": "2017-01",
-  "last": "2026-10",
+  "last": "2026-11",
   "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2017-01-01"
  },
  "WORLD.ecb_depo": {
   "ok": true,
-  "n": 118,
+  "n": 119,
   "first": "2017-01",
-  "last": "2026-10",
+  "last": "2026-11",
   "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECBDFR&cosd=2017-01-01"
  },
  "CN.usdcny": {
   "ok": true,
-  "n": 118,
+  "n": 119,
   "first": "2017-01",
-  "last": "2026-10",
+  "last": "2026-11",
   "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXCHUS&cosd=2017-01-01"
  }
 }
