@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-17T10:01:30+00:00",
+ "generatedAt": "2026-12-17T17:57:09+00:00",
  "latest": {
   "SOL.price": {
-   "value": 56.2934952,
-   "time": "2026-12-17T10:00:15+00:00",
+   "value": 58.318,
+   "time": "2026-12-17T17:55:18+00:00",
    "source": "DefiLlama coins (CoinGecko id)"
   },
   "SOL.w_dex": {
    "date": "2026-12-17",
-   "value": 0.5528,
+   "value": 1.1085,
    "partial": true,
-   "readAt": "2026-12-17T10:01:30+00:00"
+   "readAt": "2026-12-17T17:57:09+00:00"
   },
   "SOL.w_rev": {
    "date": "2026-12-16",
@@ -18,31 +18,33 @@
   },
   "SOL.w_app_rev": {
    "date": "2026-12-17",
-   "value": 1.836,
+   "value": 2.326,
    "partial": true,
-   "readAt": "2026-12-17T10:01:30+00:00"
+   "readAt": "2026-12-17T17:57:09+00:00"
   },
   "SOL.w_app_fees": {
    "date": "2026-12-17",
-   "value": 4.402,
+   "value": 5.491,
    "partial": true,
-   "readAt": "2026-12-17T10:01:30+00:00"
+   "readAt": "2026-12-17T17:57:09+00:00"
   },
   "SOL.w_etf": {
-   "date": "2026-12-16",
-   "value": 0.0
+   "date": "2026-12-17",
+   "value": 0.0,
+   "partial": true,
+   "readAt": "2026-12-17T17:57:09+00:00"
   },
   "SOL.d_tvl": {
    "date": "2026-12-17",
-   "value": 3.9248,
+   "value": 3.9937,
    "partial": true,
-   "readAt": "2026-12-17T10:01:30+00:00"
+   "readAt": "2026-12-17T17:57:09+00:00"
   },
   "SOL.d_stables": {
    "date": "2026-12-17",
-   "value": 13.0877,
+   "value": 13.089,
    "partial": true,
-   "readAt": "2026-12-17T10:01:30+00:00"
+   "readAt": "2026-12-17T17:57:09+00:00"
   }
  },
  "errors": []
