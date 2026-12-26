@@ -1,10 +1,10 @@
 {
- "ranAt": "2026-12-26T01:18:05+00:00",
+ "ranAt": "2026-12-26T10:15:12+00:00",
  "today_utc": "2026-12-26",
  "dex": {
   "url": "https://api.llama.fi/overview/dexs/solana?excludeTotalDataChart=false&excludeTotalDataChartBreakdown=true&dataType=dailyVolume",
   "status": 200,
-  "bytes": 295445,
+  "bytes": 296365,
   "keys": [
    "allChains",
    "breakdown24h",
@@ -30,7 +30,7 @@
    "totalDataChartBreakdown",
    "totalLastFullDay"
   ],
-  "points": 1908,
+  "points": 1909,
   "first": [
    [
     1633132800,
@@ -43,23 +43,23 @@
   ],
   "last": [
    [
-    1797984000,
-    1244080667.0900002
-   ],
-   [
     1798070400,
     1415097489.1
    ],
    [
     1798156800,
-    573824821.0899999
+    819396993.78
+   ],
+   [
+    1798243200,
+    758852597.69
    ]
   ],
-  "total24h": 1330383389.83,
+  "total24h": 1385693794.48,
   "total48hto24h": 1415097489.1,
-  "total7d": 7353034778.870001,
-  "total30d": 35859725722.03997,
-  "sum_last7_finished": 7353034778.87,
+  "total7d": 7598606951.560001,
+  "total30d": 36105297894.72996,
+  "sum_last7_finished": 7598606951.56,
   "last7_days": [
    "2026-12-19",
    "2026-12-20",
@@ -73,7 +73,7 @@
  "fees_dailyFees": {
   "url": "https://api.llama.fi/overview/fees/solana?excludeTotalDataChart=false&excludeTotalDataChartBreakdown=false&dataType=dailyFees",
   "status": 200,
-  "bytes": 4385944,
+  "bytes": 4399357,
   "keys": [
    "allChains",
    "breakdown24h",
@@ -154,15 +154,9 @@
    "Options": 1,
    "Chain": 1
   },
-  "breakdown_rows": 1776,
-  "last_day": "2026-12-25",
+  "breakdown_rows": 1777,
+  "last_day": "2026-12-26",
   "recent": {
-   "2026-12-14": {
-    "chain": 0.0,
-    "mev": 98472.0,
-    "app": 5530306.689999998,
-    "unknown": 0.0
-   },
    "2026-12-15": {
     "chain": 0.0,
     "mev": 96308.0,
@@ -172,37 +166,37 @@
    "2026-12-16": {
     "chain": 0.0,
     "mev": 88163.0,
-    "app": 5534276.269999998,
+    "app": 5530301.269999998,
     "unknown": 0.0
    },
    "2026-12-17": {
     "chain": 0.0,
     "mev": 95003.0,
-    "app": 5612718.319999998,
+    "app": 5612530.319999998,
     "unknown": 0.0
    },
    "2026-12-18": {
     "chain": 0.0,
     "mev": 90030.0,
-    "app": 5871089.209999996,
+    "app": 5870720.209999996,
     "unknown": 0.0
    },
    "2026-12-19": {
     "chain": 0.0,
     "mev": 73783.0,
-    "app": 4566543.529999998,
+    "app": 4565251.529999998,
     "unknown": 0.0
    },
    "2026-12-20": {
     "chain": 0.0,
     "mev": 88873.0,
-    "app": 4763757.239999998,
+    "app": 4763656.239999998,
     "unknown": 0.0
    },
    "2026-12-21": {
     "chain": 0.0,
     "mev": 89282.0,
-    "app": 5252504.329999997,
+    "app": 5251816.329999997,
     "unknown": 0.0
    },
    "2026-12-22": {
@@ -214,7 +208,7 @@
    "2026-12-23": {
     "chain": 0.0,
     "mev": 85919.0,
-    "app": 5811125.139999997,
+    "app": 5811125.039999997,
     "unknown": 0.0
    },
    "2026-12-24": {
@@ -225,205 +219,159 @@
    },
    "2026-12-25": {
     "chain": 0.0,
-    "mev": 55109.0,
-    "app": 942483.7200000001,
+    "mev": 60067.0,
+    "app": 3863477.83,
+    "unknown": 0.0
+   },
+   "2026-12-26": {
+    "chain": 0.0,
+    "mev": 68014.0,
+    "app": 3871068.34,
     "unknown": 0.0
    }
   },
   "total_recent": {
-   "2026-12-14": 6111767.629999999,
    "2026-12-15": 5942454.759999996,
-   "2026-12-16": 6095264.5299999975,
-   "2026-12-17": 6180879.329999997,
-   "2026-12-18": 6470966.559999996,
-   "2026-12-19": 5138747.949999999,
-   "2026-12-20": 5352478.129999998,
-   "2026-12-21": 5827832.389999998,
+   "2026-12-16": 6091289.5299999975,
+   "2026-12-17": 6180691.329999997,
+   "2026-12-18": 6470597.559999996,
+   "2026-12-19": 5137455.949999999,
+   "2026-12-20": 5352377.129999998,
+   "2026-12-21": 5827144.389999998,
    "2026-12-22": 6431385.619999996,
-   "2026-12-23": 6392574.889999997,
+   "2026-12-23": 6392574.789999997,
    "2026-12-24": 5343563.929999995,
-   "2026-12-25": 1018907.7200000001
+   "2026-12-25": 3946501.4999999995,
+   "2026-12-26": 3961412.0099999993
   },
   "top_protocols_day_before_last": [
    [
     "PumpSwap",
-    1230464,
+    1154496,
     "Dexs"
    ],
    [
     "pump.fun",
-    999290,
+    908715,
     "Launchpad"
    ],
    [
-    "Axiom",
-    230476,
-    "Trading App"
-   ],
-   [
-    "Jupiter Perpetual Exchange",
-    165814,
-    "Derivatives"
-   ],
-   [
-    "Raydium AMM",
-    157728,
-    "Dexs"
-   ],
-   [
     "Collector Crypt",
-    151813,
+    280539,
     "Physical TCG"
    ],
    [
+    "Jupiter Perpetual Exchange",
+    176105,
+    "Derivatives"
+   ],
+   [
     "Orca DEX",
-    145242,
+    116236,
     "Dexs"
    ],
    [
-    "Sanctum Validator LSTs",
-    140581,
-    "Liquid Staking"
-   ],
-   [
     "Phantom Wallet",
-    117172,
+    99295,
     "Wallets"
    ],
    [
     "ORE Protocol",
-    100720,
+    91852,
     "Gamified Mining"
    ],
    [
-    "Lunar Lander",
-    93535,
-    "Transaction Execution"
-   ],
-   [
-    "Huma",
-    92285,
-    "RWA"
+    "Raydium AMM",
+    89242,
+    "Dexs"
    ],
    [
     "Kamino Lend",
-    88794,
+    88688,
     "Lending"
    ],
    [
-    "LaunchLab",
-    83411,
-    "Launchpad"
-   ],
-   [
-    "Jito Liquid Staking",
-    81704,
-    "Liquid Staking"
-   ],
-   [
-    "Binance Staked SOL",
-    80663,
-    "Liquid Staking"
-   ],
-   [
-    "Jupiter Lend",
-    78561,
-    "Lending"
-   ],
-   [
-    "pump.fun Mobile App",
-    78278,
-    "Interface"
+    "Lunar Lander",
+    77163,
+    "Transaction Execution"
    ],
    [
     "OnRe",
-    75773,
+    75076,
     "RWA"
    ],
    [
+    "LaunchLab",
+    74701,
+    "Launchpad"
+   ],
+   [
+    "Sat Rush",
+    69696,
+    "Gamified Mining"
+   ],
+   [
+    "GMGN",
+    55690,
+    "Trading App"
+   ],
+   [
     "Jito MEV Tips",
-    69646,
+    54353,
     "MEV"
    ],
    [
     "Terminal",
-    63912,
+    47946,
     "Telegram Bot"
    ],
    [
-    "Sat Rush",
-    62444,
-    "Gamified Mining"
-   ],
-   [
     "DEX Screener",
-    61911,
+    45619,
     "Coins Tracker"
    ],
    [
-    "GMGN",
-    57378,
-    "Trading App"
+    "Meteora DAMM V2",
+    40297,
+    "Dexs"
    ],
    [
-    "Meteora DAMM V2",
-    50222,
-    "Dexs"
+    "Geodnet",
+    30761,
+    "Oracle"
+   ],
+   [
+    "BlackRock BUIDL",
+    29243,
+    "RWA"
+   ],
+   [
+    "Relay",
+    28938,
+    "Cross Chain Bridge"
+   ],
+   [
+    "Hastra",
+    28900,
+    "RWA"
+   ],
+   [
+    "Marinade Native",
+    23595,
+    "Staking Pool"
+   ],
+   [
+    "Render Network BME",
+    22551,
+    "DePIN"
+   ],
+   [
+    "Marinade Liquid Staking",
+    21315,
+    "Liquid Staking"
    ]
   ],
   "category_totals": {
-   "2026-12-22": {
-    "Dexs": 2168041,
-    "Launchpad": 1187734,
-    "Liquid Staking": 495679,
-    "Trading App": 491000,
-    "Derivatives": 390902,
-    "RWA": 296111,
-    "Lending": 186572,
-    "Gamified Mining": 163231,
-    "Wallets": 123391,
-    "Transaction Execution": 120264,
-    "Telegram Bot": 107127,
-    "MEV": 103939,
-    "Interface": 83834,
-    "Coins Tracker": 68161,
-    "Physical TCG": 62430,
-    "DePIN": 48860,
-    "DEX Aggregator": 48198,
-    "Bridge Aggregator": 48198,
-    "Cross Chain Bridge": 44518,
-    "Staking Pool": 38319,
-    "Risk Curators": 19842,
-    "Oracle": 19125,
-    "Developer Tools": 17288,
-    "Privacy": 9534,
-    "Liquidity Manager": 7813,
-    "Dual-Token Stablecoin": 7664,
-    "DAO Service Provider": 6314,
-    "Prediction Market": 5864,
-    "Payments": 4125,
-    "Stablecoin Issuer": 3155,
-    "Yield Aggregator": 2326,
-    "Basis Trading": 2103,
-    "DCA Tools": 1695,
-    "Bridge": 1677,
-    "Liquid Restaking": 1169,
-    "Yield": 828,
-    "Restaking": 745,
-    "Domains": 141,
-    "SoFi": 119,
-    "Gaming": 52,
-    "NFT Lending": 20,
-    "Luck Games": 0,
-    "Services": 0,
-    "OTC Marketplace": 0,
-    "AI Agents": 0,
-    "Bridge Aggregators": 0,
-    "Reserve Currency": 0,
-    "Liquidity Automation": 0,
-    "Options": 0,
-    "Onchain Capital Allocator": -898
-   },
    "2026-12-23": {
     "Dexs": 2115241,
     "Launchpad": 1181945,
@@ -528,49 +476,61 @@
     "Options": 0
    },
    "2026-12-25": {
-    "Physical TCG": 290229,
-    "Dexs": 250677,
-    "Wallets": 103599,
-    "Transaction Execution": 77813,
-    "MEV": 55109,
-    "Coins Tracker": 47853,
+    "Dexs": 1417596,
+    "Launchpad": 997221,
+    "Physical TCG": 305240,
+    "Derivatives": 207594,
+    "Gamified Mining": 165986,
+    "RWA": 139137,
+    "Wallets": 103760,
+    "Lending": 100810,
+    "Transaction Execution": 77163,
+    "MEV": 60067,
+    "Trading App": 59818,
+    "Telegram Bot": 58277,
+    "Coins Tracker": 46114,
     "Staking Pool": 33454,
     "Oracle": 30761,
-    "Cross Chain Bridge": 29108,
-    "DePIN": 22585,
-    "Liquid Staking": 21315,
-    "Risk Curators": 18967,
-    "Lending": 8330,
-    "Bridge Aggregator": 7346,
-    "DEX Aggregator": 5398,
-    "Launchpad": 3158,
-    "Trading App": 2555,
-    "Privacy": 2422,
-    "Liquidity Manager": 2296,
-    "Basis Trading": 1959,
-    "Interface": 1485,
-    "RWA": 912,
-    "Payments": 608,
-    "Yield": 487,
+    "Cross Chain Bridge": 28966,
+    "Liquid Staking": 22863,
+    "DePIN": 22551,
+    "Risk Curators": 19219,
+    "Developer Tools": 11169,
+    "Bridge Aggregator": 10541,
+    "DEX Aggregator": 5592,
+    "Payments": 4730,
+    "Liquidity Manager": 4389,
+    "Privacy": 3250,
+    "Yield Aggregator": 2440,
+    "Basis Trading": 2085,
+    "Interface": 1781,
+    "Dual-Token Stablecoin": 1449,
+    "Bridge": 948,
+    "Yield": 536,
     "Onchain Capital Allocator": 345,
-    "Telegram Bot": 114,
-    "NFT Lending": 18,
-    "Gaming": 3,
-    "AI Agents": 0,
-    "SoFi": 0,
+    "Domains": 260,
+    "Liquid Restaking": 178,
+    "SoFi": 61,
+    "Gaming": 35,
+    "NFT Lending": 20,
+    "Restaking": 2,
+    "Luck Games": 0,
     "Prediction Market": 0,
-    "Bridge Aggregators": 0,
-    "Gamified Mining": 0,
+    "Options": 0,
     "Services": 0,
-    "Liquidity Automation": 0,
-    "Derivatives": 0
+    "OTC Marketplace": 0,
+    "AI Agents": 0,
+    "Stablecoin Issuer": 0,
+    "Bridge Aggregators": 0,
+    "Reserve Currency": 0,
+    "Liquidity Automation": 0
    }
   },
   "unknown_top": [],
-  "total24h": 5281484.739999997,
-  "total7d": 35505490.63000003,
+  "total24h": 4475967.52,
+  "total7d": 38431003.31000001,
   "sample_protocol": {
-   "total24h": 89242,
+   "total24h": 82711,
    "total48hto24h": 157728,
    "totalLastFullDay": 89242,
    "total7d": 1019126,
@@ -584,9 +544,9 @@
    "totalAllTime": 1470772000,
    "average1y": 338837.6082191781,
    "monthlyAverage1y": 10314216.794191781,
-   "change_1d": -43.42,
-   "change_7d": -46.37,
-   "change_1m": -68.49,
+   "change_1d": -47.56,
+   "change_7d": -50.3,
+   "change_1m": -70.8,
    "change_7dover7d": -6.85,
    "change_30dover30d": -37.06,
    "defillamaId": "214",
@@ -600,7 +560,7 @@
  "fees_dailyRevenue": {
   "url": "https://api.llama.fi/overview/fees/solana?excludeTotalDataChart=false&excludeTotalDataChartBreakdown=false&dataType=dailyRevenue",
   "status": 200,
-  "bytes": 3887464,
+  "bytes": 3899877,
   "keys": [
    "allChains",
    "breakdown24h",
@@ -680,15 +640,9 @@
    "Options": 1,
    "Chain": 1
   },
-  "breakdown_rows": 1776,
-  "last_day": "2026-12-25",
+  "breakdown_rows": 1777,
+  "last_day": "2026-12-26",
   "recent": {
-   "2026-12-14": {
-    "chain": 0.0,
-    "mev": 1205.0,
-    "app": 2319249.8499999996,
-    "unknown": 0.0
-   },
    "2026-12-15": {
     "chain": 0.0,
     "mev": 1274.0,
@@ -698,37 +652,37 @@
    "2026-12-16": {
     "chain": 0.0,
     "mev": 1576.0,
-    "app": 2287689.25,
+    "app": 2283714.25,
     "unknown": 0.0
    },
    "2026-12-17": {
     "chain": 0.0,
     "mev": 1196.0,
-    "app": 2437081.169999998,
+    "app": 2436893.169999998,
     "unknown": 0.0
    },
    "2026-12-18": {
     "chain": 0.0,
     "mev": 1323.0,
-    "app": 2444214.759999999,
+    "app": 2443845.759999999,
     "unknown": 0.0
    },
    "2026-12-19": {
     "chain": 0.0,
     "mev": 1080.0,
-    "app": 2047506.0700000003,
+    "app": 2046214.0700000003,
     "unknown": 0.0
    },
    "2026-12-20": {
     "chain": 0.0,
     "mev": 1110.0,
-    "app": 2075069.3100000003,
+    "app": 2074968.3100000003,
     "unknown": 0.0
    },
    "2026-12-21": {
     "chain": 0.0,
     "mev": 1650.0,
-    "app": 2259890.81,
+    "app": 2259202.81,
     "unknown": 0.0
    },
    "2026-12-22": {
@@ -740,7 +694,7 @@
    "2026-12-23": {
     "chain": 0.0,
     "mev": 1444.0,
-    "app": 2417684.6199999987,
+    "app": 2417684.5199999986,
     "unknown": 0.0
    },
    "2026-12-24": {
@@ -751,203 +705,159 @@
    },
    "2026-12-25": {
     "chain": 0.0,
-    "mev": 0.0,
-    "app": 557552.3000000003,
+    "mev": 1146.0,
+    "app": 1785015.95,
+    "unknown": 0.0
+   },
+   "2026-12-26": {
+    "chain": 0.0,
+    "mev": 1146.0,
+    "app": 1780793.0400000005,
     "unknown": 0.0
    }
   },
   "total_recent": {
-   "2026-12-14": 2357459.15,
    "2026-12-15": 2236641.629999999,
-   "2026-12-16": 2324954.2600000007,
-   "2026-12-17": 2497116.5299999984,
-   "2026-12-18": 2561231.1899999985,
-   "2026-12-19": 2072945.7900000003,
-   "2026-12-20": 2112036.3899999987,
-   "2026-12-21": 2291572.03,
+   "2026-12-16": 2320979.2600000007,
+   "2026-12-17": 2496928.5299999984,
+   "2026-12-18": 2560862.1899999985,
+   "2026-12-19": 2071653.7900000003,
+   "2026-12-20": 2111935.3899999987,
+   "2026-12-21": 2290884.03,
    "2026-12-22": 2382032.13,
-   "2026-12-23": 2440612.5399999986,
+   "2026-12-23": 2440612.439999999,
    "2026-12-24": 2128653.4299999992,
-   "2026-12-25": 560135.3000000003
+   "2026-12-25": 1789583.37,
+   "2026-12-26": 1785287.4600000004
   },
   "top_protocols_day_before_last": [
    [
     "pump.fun",
-    760112,
+    694794,
     "Launchpad"
    ],
    [
-    "PumpSwap",
-    182244,
-    "Dexs"
-   ],
-   [
     "Collector Crypt",
-    151813,
+    280539,
     "Physical TCG"
    ],
    [
-    "Axiom",
-    119307,
-    "Trading App"
+    "PumpSwap",
+    167348,
+    "Dexs"
    ],
    [
     "Phantom Wallet",
-    117172,
+    99295,
     "Wallets"
    ],
    [
     "ORE Protocol",
-    100720,
+    91852,
     "Gamified Mining"
    ],
    [
-    "pump.fun Mobile App",
-    78278,
-    "Interface"
-   ],
-   [
-    "DEX Screener",
-    61911,
-    "Coins Tracker"
-   ],
-   [
     "Sat Rush",
-    49367,
+    55097,
     "Gamified Mining"
    ],
    [
     "GMGN",
-    48023,
+    48498,
     "Trading App"
    ],
    [
+    "DEX Screener",
+    45619,
+    "Coins Tracker"
+   ],
+   [
     "Jupiter Perpetual Exchange",
-    41454,
+    44026,
     "Derivatives"
-   ],
-   [
-    "Jupiter 1000x",
-    35042,
-    "Derivatives"
-   ],
-   [
-    "Terminal",
-    33454,
-    "Telegram Bot"
    ],
    [
     "Geodnet",
-    33252,
+    30761,
     "Oracle"
    ],
    [
-    "GMX Solana",
-    30697,
-    "Derivatives"
-   ],
-   [
-    "Raydium AMM",
-    24269,
-    "Dexs"
-   ],
-   [
-    "Orca DEX",
-    18881,
-    "Dexs"
-   ],
-   [
-    "Beezie",
-    18118,
-    "Physical TCG"
-   ],
-   [
-    "MetaMask Wallet",
-    18050,
-    "Wallets"
-   ],
-   [
-    "Sanctum Validator LSTs",
-    17956,
-    "Liquid Staking"
+    "Terminal",
+    24072,
+    "Telegram Bot"
    ],
    [
     "Render Network BME",
-    16276,
+    22551,
     "DePIN"
    ],
    [
-    "Futarchy AMM",
-    15137,
+    "Beezie",
+    19055,
+    "Physical TCG"
+   ],
+   [
+    "Jupiter 1000x",
+    16428,
+    "Derivatives"
+   ],
+   [
+    "Orca DEX",
+    15111,
+    "Dexs"
+   ],
+   [
+    "Raydium AMM",
+    13428,
     "Dexs"
    ],
    [
     "Kamino Lend",
-    11290,
+    11213,
     "Lending"
    ],
    [
     "LaunchLab",
-    11265,
+    9943,
     "Launchpad"
    ],
    [
+    "GMX Solana",
+    8163,
+    "Derivatives"
+   ],
+   [
     "Meteora DAMM V2",
-    9919,
+    7907,
     "Dexs"
+   ],
+   [
+    "Futarchy AMM",
+    6221,
+    "Dexs"
+   ],
+   [
+    "Trojan",
+    5672,
+    "Telegram Bot"
+   ],
+   [
+    "Mayan DEX Aggregator",
+    5284,
+    "DEX Aggregator"
+   ],
+   [
+    "Phygitals",
+    5059,
+    "Physical TCG"
+   ],
+   [
+    "MetaMask Wallet",
+    4465,
+    "Wallets"
    ]
   ],
   "category_totals": {
-   "2026-12-22": {
-    "Launchpad": 796117,
-    "Trading App": 328847,
-    "Dexs": 306740,
-    "Gamified Mining": 150840,
-    "Derivatives": 127723,
-    "Wallets": 123391,
-    "Interface": 83834,
-    "Coins Tracker": 68161,
-    "Physical TCG": 62430,
-    "Telegram Bot": 60681,
-    "DePIN": 48860,
-    "DEX Aggregator": 48114,
-    "Lending": 23293,
-    "Liquid Staking": 21562,
-    "Oracle": 19125,
-    "RWA": 9695,
-    "Privacy": 9534,
-    "Staking Pool": 9500,
-    "DAO Service Provider": 6314,
-    "Prediction Market": 5823,
-    "Dual-Token Stablecoin": 5072,
-    "Payments": 4125,
-    "Cross Chain Bridge": 3757,
-    "Stablecoin Issuer": 2863,
-    "DCA Tools": 1695,
-    "MEV": 1621,
-    "Bridge": 1584,
-    "Risk Curators": 1432,
-    "Bridge Aggregator": 1346,
-    "Developer Tools": 1317,
-    "Onchain Capital Allocator": 1097,
-    "Liquidity Manager": 896,
-    "Yield": 825,
-    "Basis Trading": 195,
-    "Domains": 141,
-    "SoFi": 119,
-    "Gaming": 44,
-    "Liquid Restaking": 23,
-    "NFT Lending": 20,
-    "Restaking": 0,
-    "Luck Games": 0,
-    "Services": 0,
-    "OTC Marketplace": 0,
-    "AI Agents": 0,
-    "Bridge Aggregators": 0,
-    "Reserve Currency": 0,
-    "Liquidity Automation": 0,
-    "Options": 0
-   },
    "2026-12-23": {
     "Launchpad": 811430,
     "Physical TCG": 383402,
@@ -1047,47 +957,57 @@
     "Options": 0
    },
    "2026-12-25": {
-    "Physical TCG": 290229,
-    "Wallets": 103599,
-    "Coins Tracker": 47853,
-    "Dexs": 37854,
+    "Launchpad": 710364,
+    "Physical TCG": 305240,
+    "Dexs": 215752,
+    "Gamified Mining": 151387,
+    "Wallets": 103760,
+    "Derivatives": 68618,
+    "Trading App": 51348,
+    "Coins Tracker": 46114,
+    "Telegram Bot": 33105,
     "Oracle": 30761,
-    "DePIN": 22585,
-    "DEX Aggregator": 5329,
+    "DePIN": 22551,
+    "Lending": 12325,
+    "DEX Aggregator": 5522,
+    "RWA": 5284,
+    "Payments": 4730,
     "Staking Pool": 4188,
-    "Liquid Staking": 2583,
-    "Cross Chain Bridge": 2527,
-    "Trading App": 2491,
-    "Privacy": 2422,
-    "Launchpad": 2357,
-    "Interface": 1485,
-    "Risk Curators": 1386,
-    "Payments": 608,
-    "Yield": 470,
+    "Liquid Staking": 3421,
+    "Privacy": 3250,
+    "Cross Chain Bridge": 2518,
+    "Interface": 1781,
+    "Dual-Token Stablecoin": 1449,
+    "Risk Curators": 1418,
+    "MEV": 1146,
+    "Bridge": 865,
+    "Liquidity Manager": 653,
+    "Bridge Aggregator": 580,
+    "Yield": 514,
     "Onchain Capital Allocator": 345,
-    "Bridge Aggregator": 315,
-    "Liquidity Manager": 225,
+    "Domains": 260,
     "Basis Trading": 195,
-    "RWA": 156,
-    "Telegram Bot": 114,
-    "Lending": 40,
-    "NFT Lending": 18,
-    "AI Agents": 0,
-    "SoFi": 0,
-    "MEV": 0,
+    "SoFi": 61,
+    "Gaming": 32,
+    "Liquid Restaking": 22,
+    "NFT Lending": 20,
+    "Restaking": 2,
+    "Luck Games": 0,
     "Prediction Market": 0,
-    "Bridge Aggregators": 0,
-    "Gamified Mining": 0,
+    "Options": 0,
     "Services": 0,
-    "Liquidity Automation": 0,
-    "Derivatives": 0
+    "OTC Marketplace": 0,
+    "AI Agents": 0,
+    "Bridge Aggregators": 0,
+    "Reserve Currency": 0,
+    "Liquidity Automation": 0
    }
   },
   "unknown_top": [],
-  "total24h": 2200948.600000001,
-  "total7d": 13987987.609999988,
+  "total24h": 2017601.1500000001,
+  "total7d": 15215354.579999993,
   "sample_protocol": {
-   "total24h": 13428,
+   "total24h": 12450,
    "total48hto24h": 24269,
    "totalLastFullDay": 13428,
    "total7d": 154406,
@@ -1101,9 +1021,9 @@
    "totalAllTime": 133532078,
    "average1y": 51112.65753424657,
    "monthlyAverage1y": 1555869.2953424659,
-   "change_1d": -44.67,
-   "change_7d": -45.89,
-   "change_1m": -69.28,
+   "change_1d": -48.7,
+   "change_7d": -49.83,
+   "change_1m": -71.52,
    "change_7dover7d": -6.64,
    "change_30dover30d": -38.5,
    "defillamaId": "214",
@@ -1117,7 +1037,7 @@
  "chain_summary_dailyFees": {
   "url": "https://api.llama.fi/summary/fees/solana?dataType=dailyFees",
   "status": 200,
-  "bytes": 136404,
+  "bytes": 136513,
   "keys": [
    "address",
    "annualized1y",
@@ -1158,17 +1078,14 @@
    "totalAllTime",
    "totalDataChart",
    "totalDataChartBreakdown",
+   "totalLastFullDay",
    "treasury",
    "twitter",
    "unknownBreakdownMethodology",
    "url"
   ],
-  "points": 2168,
+  "points": 2169,
   "last": [
-   [
-    1797897600,
-    345060
-   ],
    [
     1797984000,
     310664
@@ -1176,17 +1093,17 @@
    [
     1798070400,
     294257
+   ],
+   [
+    1798156800,
+    238340
    ]
   ],
-  "total24h": 294257,
+  "total24h": 238340,
   "category": "Chain",
   "name": "Solana"
  },
  "rev_components_recent": {
-  "2026-12-14": {
-   "chain_fees": 302796.0,
-   "mev_tips": 98472.0
-  },
   "2026-12-15": {
    "chain_fees": 296662.0,
    "mev_tips": 96308.0
@@ -1228,8 +1145,12 @@
    "mev_tips": 76203.0
   },
   "2026-12-25": {
+   "chain_fees": 238340.0,
+   "mev_tips": 60067.0
+  },
+  "2026-12-26": {
    "chain_fees": null,
-   "mev_tips": 55109.0
+   "mev_tips": 68014.0
   }
  },
  "tvl": {
@@ -1254,18 +1175,18 @@
    },
    {
     "date": 1798156800,
-    "tvl": 4107188919
+    "tvl": 4095781832
    },
    {
     "date": 1798243200,
-    "tvl": 4107191301
+    "tvl": 4057958725
    }
   ]
  },
  "stables": {
   "url": "https://stablecoins.llama.fi/stablecoincharts/Solana",
   "status": 200,
-  "bytes": 799319,
+  "bytes": 799320,
   "points": 1691,
   "first_keys": [
    "date",
@@ -1378,44 +1299,44 @@
      "peggedMYR": 0
     },
     "totalCirculatingUSD": {
-     "peggedUSD": 12647583719.01,
-     "peggedEUR": 105441842.47,
-     "peggedJPY": 44.89,
-     "peggedCHF": 1125170.43,
-     "peggedAUD": 260460.5,
-     "peggedSGD": 34447.17,
-     "peggedGBP": 466718.01,
+     "peggedUSD": 12646736948.76,
+     "peggedEUR": 105450079.24,
+     "peggedJPY": 43.59,
+     "peggedCHF": 1126186.5,
+     "peggedAUD": 259693.65,
+     "peggedSGD": 34422.04,
+     "peggedGBP": 466758.03,
      "peggedTRY": 156239.89,
-     "peggedCAD": 72624.37,
+     "peggedCAD": 72574.59,
      "peggedKRW": 0.7,
      "peggedCOP": 4375.96,
      "peggedMXN": 495517.88,
-     "peggedREAL": 129077.68,
-     "peggedZAR": 4112594.87,
-     "peggedNGN": 37224.75,
-     "peggedMYR": 169741.35
+     "peggedREAL": 129001.12,
+     "peggedZAR": 4111636.78,
+     "peggedNGN": 27068.77,
+     "peggedMYR": 169503.09
     },
     "totalMintedUSD": {
-     "peggedUSD": 12235883519.95,
-     "peggedEUR": 105412798.16,
-     "peggedJPY": 44.89,
-     "peggedCHF": 1125170.43,
-     "peggedAUD": 260460.5,
-     "peggedSGD": 34447.17,
-     "peggedGBP": 466718.01,
+     "peggedUSD": 12235094552.68,
+     "peggedEUR": 105421102.32,
+     "peggedJPY": 43.59,
+     "peggedCHF": 1126186.5,
+     "peggedAUD": 259693.65,
+     "peggedSGD": 34422.04,
+     "peggedGBP": 466758.03,
      "peggedTRY": 156239.89,
-     "peggedCAD": 72624.37,
+     "peggedCAD": 72574.59,
      "peggedKRW": 0,
      "peggedCOP": 4375.96,
      "peggedMXN": 495517.88,
-     "peggedREAL": 129077.68,
-     "peggedZAR": 4112594.87,
-     "peggedNGN": 37224.75,
-     "peggedMYR": 169741.35
+     "peggedREAL": 129001.12,
+     "peggedZAR": 4111636.78,
+     "peggedNGN": 27068.77,
+     "peggedMYR": 169503.09
     },
     "totalBridgedToUSD": {
-     "peggedUSD": 413162676.61,
-     "peggedEUR": 29044.3,
+     "peggedUSD": 413104824.27,
+     "peggedEUR": 28976.92,
      "peggedJPY": 0,
      "peggedCHF": 0,
      "peggedAUD": 0,
@@ -1480,17 +1401,17 @@
   "url": "https://coins.llama.fi/prices/current/coingecko:solana",
   "status": 200,
   "coin": {
-   "price": 61.270319580000006,
+   "price": 59.603,
    "symbol": "SOL",
-   "timestamp": 1798247761,
+   "timestamp": 1798279811,
    "confidence": 0.999
   }
  },
  "page": {
   "url": "https://defillama.com/chain/solana",
   "status": 200,
-  "bytes": 828488,
-  "buildId": "88263968bdb5e1c41a1d483f267591c86830c5e0",
+  "bytes": 827743,
+  "buildId": "4a003f22386d955eb4b730e3f6ef77e7464c3bcf",
   "pageProps": {
    "chain": [
     "str",
@@ -1514,7 +1435,7 @@
    ],
    "tvlChart": [
     "list",
-    2110
+    2111
    ],
    "summary": [
     "str",
@@ -1678,19 +1599,19 @@
    ],
    "pageClockSec": [
     "int",
-    1798245774
+    1798278024
    ]
   },
   "values": {
-   "chainFees": "{\"totals\": {\"status\": \"loaded\", \"data\": {\"total24h\": 294257, \"total7d\": 1759320, \"total30d\": 9247629}}, \"feesPaid\": {\"status\": \"loaded\", \"data\": {\"total24h\": 5288993.7799999975, \"chart\": null}}, \"rev\": {\"status\": \"loaded\", \"data\": {\"total24h\": 350807, \"total7d\": 2295232, \"total30d\": 11994046, \"chainFees24h\": 294257, \"mevTips24h\": 56550}}}",
-   "chainRevenue": "{\"status\": \"loaded\", \"data\": {\"total24h\": 23408, \"total7d\": 134264, \"total30d\": 710685}}",
-   "appRevenue": "{\"status\": \"loaded\", \"data\": {\"total24h\": 2167216.3000000007, \"total7d\": 13811947.959999992, \"total30d\": 70596626.91000009, \"change_7dover7d\": -12.97, \"rank\": {\"rank\": 3, \"count\": 146, \"entities\": \"chains\", \"metric\": \"24h app revenue\", \"seeAllHref\": \"/app-revenue/chains\", \"peers\": [{\"rank\": 1, \"name\": \"Ethereum\", \"href\": \"/chain/ethereum\", \"logo\": \"https://icons.llamao.fi/icons/chains/rsz_ethereum?w=48&h=48\", \"value\": 2572581.619999999}, {\"rank\": 2, \"name\": \"Hyperliquid L1\", \"href\": \"/chain/hyperliquid-l1\", \"logo\": \"https://icons.llamao.fi/icons/chains/rsz_hyperliquid l1?w=48&h=48\", \"value\": 2337596.8599999994}, {\"rank\": 3, \"name\": \"Solana\", \"href\": \"/chain/solana\", \"logo\": \"https://icons.llamao.fi/icons/chains/rsz_solana?w=48&h=48\", \"value\": 2170002.0900000003}, {\"rank\": 4, \"name\": \"TON\", \"href\": \"/chain/ton\", \"logo\": \"https://icons.llamao.fi/icons/chains/rsz_ton?w=48&h=48\", \"value\": 763879.82}]}}}",
-   "appFees": "{\"status\": \"loaded\", \"data\": {\"total24h\": 4715061.459999999, \"total7d\": 31933119.550000034, \"total30d\": 167586995.96000013, \"change_7dover7d\": -15.03, \"rank\": {\"rank\": 3, \"count\": 176, \"entities\": \"chains\", \"metric\": \"24h app fees\", \"seeAllHref\": \"/app-fees/chains\", \"peers\": [{\"rank\": 1, \"name\": \"Ethereum\", \"href\": \"/chain/ethereum\", \"logo\": \"https://icons.llamao.fi/icons/chains/rsz_ethereum?w=48&h=48\", \"value\": 11439962.219999997}, {\"rank\": 2, \"name\": \"Hyperliquid L1\", \"href\": \"/chain/hyperliquid-l1\", \"logo\": \"https://icons.llamao.fi/icons/chains/rsz_hyperliquid l1?w=48&h=48\", \"value\": 5124956.39}, {\"rank\": 3, \"name\": \"Solana\", \"href\": \"/chain/solana\", \"logo\": \"https://icons.llamao.fi/icons/chains/rsz_solana?w=48&h=48\", \"value\": 5086989.609999996}, {\"rank\": 4, \"name\": \"Base\", \"href\": \"/chain/base\", \"logo\": \"https://icons.llamao.fi/icons/chains/rsz_base?w=48&h=48\", \"value\": 2472760.369999999}]}}}",
-   "dexs": "{\"total24h\": 1237109523.1299999, \"total7d\": 6796831136.780001, \"total30d\": 33088796526.47, \"change_7dover7d\": 13.23, \"dexsDominance\": {\"status\": \"loaded\", \"data\": null}, \"chart\": null, \"rank\": {\"rank\": 1, \"count\": 168, \"entities\": \"chains\", \"metric\": \"24h DEX volume\", \"seeAllHref\": \"/dexs/chains\", \"peers\": [{\"rank\": 1, \"name\": \"Solana\", \"href\": \"/chain/solana\", \"logo\": \"https://icons.llamao.fi/icons/chains/rsz_solana?w=48&h=48\", \"value\": 1315107523.4299998}, {\"rank\": 2, \"name\": \"Base\", \"href\": \"/chain/base\", \"logo\": \"https://icons.llamao.fi/icons/chains/rsz_base?w=48&h=48\", \"value\": 1100657219.71}, {\"rank\": 3, \"name\": \"Ethereum\", \"href\": \"/chain/ethereum\", \"logo\": \"https://icons.llamao.fi/icons/chains/rsz_ethereum?w=48&h=48\", \"value\": 1031331251.7099998}]}}",
-   "users": "{\"activeUsers\": {\"status\": \"loaded\", \"data\": 2614558}, \"newUsers\": {\"status\": \"loaded\", \"data\": null}, \"transactions\": {\"status\": \"loaded\", \"data\": 97942613}}",
+   "chainFees": "{\"totals\": {\"status\": \"loaded\", \"data\": {\"total24h\": 238340, \"total7d\": 1997660, \"total30d\": 9485969}}, \"feesPaid\": {\"status\": \"loaded\", \"data\": {\"total24h\": 4475967.52, \"chart\": null}}, \"rev\": {\"status\": \"loaded\", \"data\": {\"total24h\": 301786, \"total7d\": 2533962, \"total30d\": 12232776, \"chainFees24h\": 238340, \"mevTips24h\": 63446}}}",
+   "chainRevenue": "{\"status\": \"loaded\", \"data\": {\"total24h\": 23122, \"total7d\": 157386, \"total30d\": 733807}}",
+   "appRevenue": "{\"status\": \"loaded\", \"data\": {\"total24h\": 2013033.73, \"total7d\": 15034941.469999995, \"total30d\": 71793094.42000017, \"change_7dover7d\": -5.23, \"rank\": {\"rank\": 2, \"count\": 149, \"entities\": \"chains\", \"metric\": \"24h app revenue\", \"seeAllHref\": \"/app-revenue/chains\", \"peers\": [{\"rank\": 1, \"name\": \"Hyperliquid L1\", \"href\": \"/chain/hyperliquid-l1\", \"logo\": \"https://icons.llamao.fi/icons/chains/rsz_hyperliquid l1?w=48&h=48\", \"value\": 2081620.98}, {\"rank\": 2, \"name\": \"Solana\", \"href\": \"/chain/solana\", \"logo\": \"https://icons.llamao.fi/icons/chains/rsz_solana?w=48&h=48\", \"value\": 2013161.73}, {\"rank\": 3, \"name\": \"Ethereum\", \"href\": \"/chain/ethereum\", \"logo\": \"https://icons.llamao.fi/icons/chains/rsz_ethereum?w=48&h=48\", \"value\": 1245695.6699999997}]}}}",
+   "appFees": "{\"status\": \"loaded\", \"data\": {\"total24h\": 4393037.85, \"total7d\": 34844617.520000055, \"total30d\": 170471967.9300002, \"change_7dover7d\": -7.26, \"rank\": {\"rank\": 3, \"count\": 175, \"entities\": \"chains\", \"metric\": \"24h app fees\", \"seeAllHref\": \"/app-fees/chains\", \"peers\": [{\"rank\": 1, \"name\": \"Ethereum\", \"href\": \"/chain/ethereum\", \"logo\": \"https://icons.llamao.fi/icons/chains/rsz_ethereum?w=48&h=48\", \"value\": 4959763.679999997}, {\"rank\": 2, \"name\": \"Hyperliquid L1\", \"href\": \"/chain/hyperliquid-l1\", \"logo\": \"https://icons.llamao.fi/icons/chains/rsz_hyperliquid l1?w=48&h=48\", \"value\": 4653995.32}, {\"rank\": 3, \"name\": \"Solana\", \"href\": \"/chain/solana\", \"logo\": \"https://icons.llamao.fi/icons/chains/rsz_solana?w=48&h=48\", \"value\": 4393512.85}, {\"rank\": 4, \"name\": \"TON\", \"href\": \"/chain/ton\", \"logo\": \"https://icons.llamao.fi/icons/chains/rsz_ton?w=48&h=48\", \"value\": 2392853.59}]}}}",
+   "dexs": "{\"total24h\": 1285707570.46, \"total7d\": 7031192433.150001, \"total30d\": 33323157822.84, \"change_7dover7d\": 17.14, \"dexsDominance\": {\"status\": \"loaded\", \"data\": 4.77}, \"chart\": null, \"rank\": {\"rank\": 1, \"count\": 172, \"entities\": \"chains\", \"metric\": \"24h DEX volume\", \"seeAllHref\": \"/dexs/chains\", \"peers\": [{\"rank\": 1, \"name\": \"Solana\", \"href\": \"/chain/solana\", \"logo\": \"https://icons.llamao.fi/icons/chains/rsz_solana?w=48&h=48\", \"value\": 1285707570.46}, {\"rank\": 2, \"name\": \"Ethereum\", \"href\": \"/chain/ethereum\", \"logo\": \"https://icons.llamao.fi/icons/chains/rsz_ethereum?w=48&h=48\", \"value\": 1119112392.83}, {\"rank\": 3, \"name\": \"Base\", \"href\": \"/chain/base\", \"logo\": \"https://icons.llamao.fi/icons/chains/rsz_base?w=48&h=48\", \"value\": 952364265.96}]}}",
+   "users": "{\"activeUsers\": {\"status\": \"loaded\", \"data\": 2501299}, \"newUsers\": {\"status\": \"loaded\", \"data\": null}, \"transactions\": {\"status\": \"loaded\", \"data\": 101101079}}",
    "inflows": "null",
-   "tvlChartSummary": "{\"totalValueUSD\": 4106942570, \"tvlPrevDay\": null, \"valueChange24hUSD\": null, \"change24h\": null, \"computedAtMs\": 1798245774657}",
-   "chainTokenInfo": "{\"gecko_id\": \"solana\", \"token_symbol\": \"SOL\", \"registryToken\": null, \"tokenPageRoute\": \"/token/SOL\", \"coinbase\": {\"geckoId\": \"solana\", \"symbol\": \"SOL\"}, \"market\": {\"status\": \"loaded\", \"data\": {\"current_price\": 61.284922449999996, \"market_cap\": 36561487099.46395, \"fully_diluted_valuation\": 39213612406.81312}}}",
+   "tvlChartSummary": "{\"totalValueUSD\": 4056463734, \"tvlPrevDay\": 4095781832, \"valueChange24hUSD\": -39318098, \"change24h\": -0.9599656332476256, \"computedAtMs\": 1798278024233}",
+   "chainTokenInfo": "{\"gecko_id\": \"solana\", \"token_symbol\": \"SOL\", \"registryToken\": null, \"tokenPageRoute\": \"/token/SOL\", \"coinbase\": {\"geckoId\": \"solana\", \"symbol\": \"SOL\"}, \"market\": {\"status\": \"loaded\", \"data\": {\"current_price\": 59.94170805, \"market_cap\": 35763444412.44391, \"fully_diluted_valuation\": 38357770226.581116}}}",
    "chainIncentives": "null",
    "stablecoins_keys": [
     "data",
@@ -1698,7 +1619,7 @@
    ],
    "charts": "[\"TVL\", \"Stablecoins Mcap\", \"Chain Fees\", \"Chain Revenue\", \"Holders Revenue\", \"DEXs Volume\", \"Perps Volume\", \"App Revenue\", \"App Fees\", \"Bridged TVL\", \"Active Addresses\", \"Transactions\", \"Net Inflows\", \"Token Price\", \"Token Mcap\", \"Token Volume\"]"
   },
-  "near:Chain REV": "Chain REV (24h)         $350,807",
+  "near:Chain REV": "Chain REV (24h)         $301,786",
   "near:App Revenue": "App Revenue, App Fees, Bridged TVL, Active Addresses, Transactions, Net Inflows, Token Price, Token Mcap, Token Volume, RWA Active AUM, and protocols on Solana.\" data-next-head=\"\"/>  <meta property=\"o",
   "near:App Fees": "App Fees, Bridged TVL, Active Addresses, Transactions, Net Inflows, Token Price, Token Mcap, Token Volume, RWA Active AUM, and protocols on Solana.\" data-next-head=\"\"/>  <meta property=\"og:url\" conten",
   "near:Chain Fees": "Chain Fees, Chain Revenue, Holders Revenue, DEXs Volume, Perps Volume, App Revenue, App Fees, Bridged TVL, Active Addresses, Transactions, Net Inflows, Token Price, Token Mcap, Token Volume, RWA Activ",
