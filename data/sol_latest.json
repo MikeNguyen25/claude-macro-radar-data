@@ -1,46 +1,49 @@
 {
- "generatedAt": "2026-12-28T01:19:02+00:00",
+ "generatedAt": "2026-12-28T11:49:06+00:00",
  "latest": {
   "SOL.price": {
-   "value": 59.658210000000004,
-   "time": "2026-12-28T01:30:21+00:00",
+   "value": 58.641887,
+   "time": "2026-12-28T11:45:05+00:00",
    "source": "DefiLlama coins (CoinGecko id)"
   },
   "SOL.w_dex": {
-   "date": "2026-12-27",
-   "value": 0.855
+   "date": "2026-12-28",
+   "value": 0.8737,
+   "partial": true,
+   "readAt": "2026-12-28T11:49:06+00:00"
   },
   "SOL.w_rev": {
-   "date": "2026-12-26",
-   "value": 0.355
+   "date": "2026-12-27",
+   "value": 0.338
   },
   "SOL.w_app_rev": {
-   "date": "2026-12-26",
-   "value": 2.104
+   "date": "2026-12-28",
+   "value": 1.961,
+   "partial": true,
+   "readAt": "2026-12-28T11:49:06+00:00"
   },
   "SOL.w_app_fees": {
-   "date": "2026-12-26",
-   "value": 4.714
+   "date": "2026-12-28",
+   "value": 4.416,
+   "partial": true,
+   "readAt": "2026-12-28T11:49:06+00:00"
   },
   "SOL.w_etf": {
    "date": "2026-12-24",
    "value": 4.1
   },
   "SOL.d_tvl": {
-   "date": "2026-12-27",
-   "value": 4.0689
+   "date": "2026-12-28",
+   "value": 4.0065,
+   "partial": true,
+   "readAt": "2026-12-28T11:49:06+00:00"
   },
   "SOL.d_stables": {
    "date": "2026-12-28",
-   "value": 12.7358,
+   "value": 12.7337,
    "partial": true,
-   "readAt": "2026-12-28T01:19:02+00:00"
+   "readAt": "2026-12-28T11:49:06+00:00"
   }
  },
- "errors": [
-  {
-   "source": "defillama_fees",
-   "error": "https://api.llama.fi/overview/fees/solana?excludeTotalDataChart=false&excludeTotalDataChartBreakdown=false&dataType=dailyFees -> TimeoutError: The read operation timed out"
-  }
- ]
+ "errors": []
 }
